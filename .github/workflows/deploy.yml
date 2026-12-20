@@ -1,42 +1,81 @@
-name: Deploy Autoprod
+name: Check and optionally deploy Autoprod
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - 'fix/**'
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish main to the working VPS after tests'
+        type: boolean
+        default: false
+        required: false
 
 permissions:
   contents: read
 
 jobs:
-  deploy:
+  verify:
+    name: Test without VPS
     runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      build: ${{ steps.tests.outputs.build }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install inference dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Test local HTTP, all samples and inference
+        id: tests
+        run: python verify_app.py
+      - name: Test decision rules
+        run: node research/scenarios.cjs
 
-      - name: Copy application to VPS
+  deploy:
+    name: Publish confirmed main
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: autoprod-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Copy application files to VPS
         uses: appleboy/scp-action@v0.1.7
         with:
           host: ${{ secrets.SPRINTBOX_HOST }}
           username: ${{ secrets.SPRINTBOX_USERNAME }}
           key: ${{ secrets.SPRINTBOX_SSH_KEY }}
-          source: "app.py,vision.py,encoder.py,rules.js,index.html,Demo.html,prices.json,models"
+          source: "app.py,vision.py,encoder.py,rules.js,index.html,Demo.html,prices.json,models,samples,verify_app.py,requirements.txt"
           target: "/opt/autoprod"
           overwrite: true
           strip_components: 0
-
-      - name: Restart service and verify
+      - name: Restart service and verify the installed build
         uses: appleboy/ssh-action@v1.2.0
+        env:
+          EXPECTED_BUILD: ${{ needs.verify.outputs.build }}
         with:
           host: ${{ secrets.SPRINTBOX_HOST }}
           username: ${{ secrets.SPRINTBOX_USERNAME }}
           key: ${{ secrets.SPRINTBOX_SSH_KEY }}
-          script_stop: true
+          envs: EXPECTED_BUILD
           script: |
             set -eu
-            test -d /opt/autoprod
+            cd /opt/autoprod
+            test -n "$EXPECTED_BUILD"
+            python3 verify_app.py --files "$EXPECTED_BUILD"
             sudo systemctl restart autoprod.service
             sudo systemctl is-active autoprod.service
-            curl --fail --silent --show-error --max-time 20 http://127.0.0.1/ >/dev/null
-            echo "Autoprod deployment verified"
+            python3 verify_app.py --proxy "$EXPECTED_BUILD"
+
