@@ -3,7 +3,7 @@
 <p align="center">
   <a href="http://191.44.48.239/"><strong>Открыть сайт</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="Demo.html">Демо офлайн</a>
+  <a href="https://vladizslav.github.io/Avtoekspert/Demo.html">Демо онлайн</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="docs/interface.png">Скриншот</a>
 </p>
