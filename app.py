@@ -27,7 +27,7 @@ class Handler(BaseHTTPRequestHandler):
         self.reply(200,json.dumps(result).encode(),'application/json')
 if __name__=='__main__':
     engine=Vision()
-    with HTTPServer(('127.0.0.1',0),Handler) as server:
+    with HTTPServer(('127.0.0.1',8000),Handler) as server:
         host='127.0.0.1:'+str(server.server_port);url='http://'+host
         print(url,flush=True)
         if '--test' not in sys.argv:threading.Timer(.5,webbrowser.open,args=[url]).start()
