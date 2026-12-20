@@ -49,3 +49,6 @@ logs/
 research/**/runs/
 research/**/labels/
 research/**/tune_data/
+.venv/
+research/presence/gatefull.npz
+research/presence/testmasks.json
