@@ -1,0 +1,42 @@
+﻿name: Deploy Autoprod
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Copy application to VPS
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.SPRINTBOX_HOST }}
+          username: ${{ secrets.SPRINTBOX_USERNAME }}
+          key: ${{ secrets.SPRINTBOX_SSH_KEY }}
+          source: "app.py,vision.py,encoder.py,rules.js,index.html,Demo.html,prices.json,models"
+          target: "/opt/autoprod"
+          overwrite: true
+          strip_components: 0
+
+      - name: Restart service and verify
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.SPRINTBOX_HOST }}
+          username: ${{ secrets.SPRINTBOX_USERNAME }}
+          key: ${{ secrets.SPRINTBOX_SSH_KEY }}
+          script_stop: true
+          script: |
+            set -eu
+            test -d /opt/autoprod
+            sudo systemctl restart autoprod.service
+            sudo systemctl is-active --quiet autoprod.service
+            curl --fail --silent --show-error --max-time 20 http://127.0.0.1/ >/dev/null
+            echo "Autoprod deployment verified"
