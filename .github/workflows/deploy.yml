@@ -1,4 +1,4 @@
-﻿name: Deploy Autoprod
+name: Deploy Autoprod
 
 on:
   push:
@@ -37,6 +37,6 @@ jobs:
             set -eu
             test -d /opt/autoprod
             sudo systemctl restart autoprod.service
-            sudo systemctl is-active --quiet autoprod.service
+            sudo systemctl is-active autoprod.service
             curl --fail --silent --show-error --max-time 20 http://127.0.0.1/ >/dev/null
             echo "Autoprod deployment verified"
