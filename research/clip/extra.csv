@@ -1,0 +1,167 @@
+﻿idx;filename;part;kind;group
+0;training/01-minor/0004.JPEG;B;3;train
+2;training/01-minor/0017.JPEG;D;2;train
+5;training/01-minor/0036.JPEG;D;2;train
+6;training/01-minor/0042.JPEG;D;1;train
+7;training/01-minor/0049.JPEG;D;1;train
+8;training/01-minor/0055.JPEG;W;1;train
+11;training/01-minor/0075.JPEG;T;1;train
+12;training/01-minor/0081.JPEG;H;1;train
+14;training/01-minor/0094.JPEG;F;3;train
+17;training/01-minor/0114.JPEG;W;3;train
+18;training/01-minor/0120.JPEG;F;2;train
+20;training/01-minor/0133.JPEG;W;1;train
+21;training/01-minor/0139.JPEG;W;3;train
+22;training/01-minor/0146.JPEG;B;3;train
+23;training/01-minor/0152.JPEG;B;2;train
+24;training/01-minor/0159.JPEG;B;3;train
+25;training/01-minor/0165.JPEG;W;1;train
+26;training/01-minor/0172.JPEG;D;1;train
+28;training/01-minor/0185.JPEG;F;2;train
+29;training/01-minor/0191.JPEG;B;2;train
+30;training/01-minor/0197.JPEG;W;3;train
+33;training/01-minor/0217.JPEG;W;3;train
+36;training/01-minor/0236.JPEG;W;2;train
+37;training/01-minor/0243.JPEG;B;2;train
+39;training/01-minor/0256.JPEG;F;2;train
+40;training/01-minor/0262.JPEG;D;3;train
+45;training/01-minor/a888f89ee9f04541a06096e7424f08fb_thb.jpg;F;3;train
+46;training/01-minor/download (12).jpeg;D;1;train
+50;training/01-minor/download (36).jpeg;W;1;train
+51;training/01-minor/download (7).jpeg;D;2;train
+55;training/01-minor/images (26).jpeg;W;1;train
+57;training/01-minor/images (38).jpeg;B;3;train
+58;training/01-minor/images (43).jpeg;D;1;train
+59;training/01-minor/images (5).jpeg;F;2;train
+60;training/01-minor/images (55).jpeg;B;2;train
+61;training/01-minor/images (61).jpeg;F;2;train
+62;training/01-minor/images (7).jpeg;D;3;train
+63;training/01-minor/images (76).jpeg;H;1;train
+64;training/01-minor/images (83).jpeg;W;1;train
+65;training/01-minor/images (92).jpeg;T;1;train
+66;training/01-minor/images - 2022-12-12T151411.728.jpeg;W;2;train
+67;training/01-minor/images - 2022-12-12T151413.771.jpeg;B;2;train
+68;training/01-minor/images - 2022-12-12T151417.660.jpeg;W;3;train
+74;training/02-moderate/0030.JPEG;W;3;train
+79;training/02-moderate/0063.JPEG;D;3;train
+80;training/02-moderate/0070.JPEG;D;1;train
+81;training/02-moderate/0077.jpeg;H;3;train
+82;training/02-moderate/0083.JPEG;H;3;train
+84;training/02-moderate/0096.JPEG;F;3;train
+85;training/02-moderate/0103.JPEG;W;3;train
+86;training/02-moderate/0110.JPEG;H;1;train
+87;training/02-moderate/0116.JPEG;F;3;train
+88;training/02-moderate/0123.JPEG;F;3;train
+89;training/02-moderate/0129.JPEG;D;3;train
+91;training/02-moderate/0143.jpeg;H;1;train
+92;training/02-moderate/0149.JPEG;H;1;train
+93;training/02-moderate/0156.JPEG;D;3;train
+94;training/02-moderate/0163.JPEG;W;3;train
+95;training/02-moderate/0169.JPEG;F;3;train
+96;training/02-moderate/0176.JPEG;H;3;train
+97;training/02-moderate/0182.JPEG;W;3;train
+98;training/02-moderate/0189.JPEG;B;3;train
+99;training/02-moderate/0196.JPEG;T;3;train
+100;training/02-moderate/0202.JPEG;B;3;train
+101;training/02-moderate/0209.JPEG;W;3;train
+102;training/02-moderate/0215.JPEG;H;1;train
+103;training/02-moderate/0222.JPEG;B;3;train
+105;training/02-moderate/0235.JPEG;T;3;train
+108;training/02-moderate/0255.JPEG;W;3;train
+110;training/02-moderate/0268.JPEG;D;3;train
+111;training/02-moderate/0275.JPEG;W;1;train
+112;training/02-moderate/0282.JPEG;F;3;train
+114;training/02-moderate/0295.JPEG;H;1;train
+115;training/02-moderate/0301.JPEG;D;3;train
+116;training/02-moderate/0308.JPEG;B;3;train
+117;training/02-moderate/0315.jpeg;D;2;train
+118;training/02-moderate/2497b894c0514209a2310265d5946c9f_thb.jpg;F;3;train
+119;training/02-moderate/598d5b29cf964e9b96e6d6af1e2857db_thb.jpg;D;3;train
+120;training/02-moderate/9da25ae9e03d4726aec50985c77a9730_thb.jpg;H;3;train
+123;training/02-moderate/images (1).jpeg;H;3;train
+125;training/02-moderate/images (112).jpeg;D;1;train
+126;training/02-moderate/images (26).jpeg;W;1;train
+127;training/02-moderate/images (35).jpeg;T;3;train
+129;training/02-moderate/images (49).jpeg;F;3;train
+130;training/02-moderate/images (55).jpeg;D;1;train
+131;training/02-moderate/images (60).jpeg;F;3;train
+133;training/02-moderate/images (73).jpeg;W;3;train
+135;training/02-moderate/images (85).jpeg;H;3;train
+136;training/02-moderate/images (90).jpeg;F;3;train
+137;training/02-moderate/images (97).jpeg;F;3;train
+139;training/02-moderate/images - 2022-12-12T151420.761.jpeg;F;3;train
+140;training/03-severe/0004.JPEG;B;3;train
+141;training/03-severe/0011.JPEG;D;3;train
+143;training/03-severe/0024.JPEG;D;3;train
+144;training/03-severe/0031.JPEG;D;3;train
+152;training/03-severe/0084.JPEG;H;3;train
+153;training/03-severe/0091.JPEG;H;3;train
+158;training/03-severe/0124.JPEG;H;3;train
+159;training/03-severe/0131.JPEG;W;3;train
+166;training/03-severe/0178.JPEG;H;3;train
+168;training/03-severe/0191.JPEG;T;3;train
+172;training/03-severe/0218.JPEG;D;3;train
+176;training/03-severe/0245.JPEG;T;3;train
+177;training/03-severe/0250.JPEG;B;3;train
+183;training/03-severe/0290.JPEG;T;3;train
+184;training/03-severe/0297.JPEG;B;3;train
+188;training/03-severe/0324.JPEG;D;3;train
+195;training/03-severe/0371.JPEG;D;3;train
+196;training/03-severe/0377.JPEG;D;3;train
+200;training/03-severe/images (11).jpeg;B;3;train
+201;training/03-severe/images (20).jpeg;H;3;train
+202;training/03-severe/images (27).jpeg;D;3;train
+205;training/03-severe/images (86).jpeg;B;1;train
+207;training/03-severe/images - 2022-12-13T215956.441.jpeg;F;1;train
+209;training/03-severe/images - 2022-12-13T215957.493.jpeg;H;3;train
+210;validation/01-minor/0002.JPEG;D;2;control
+211;validation/01-minor/0006.JPEG;B;2;control
+212;validation/01-minor/0009.jpeg;D;1;control
+213;validation/01-minor/0012.JPEG;F;1;control
+215;validation/01-minor/0019.JPEG;B;3;control
+218;validation/01-minor/0030.JPEG;B;2;control
+219;validation/01-minor/0033.JPEG;B;1;control
+220;validation/01-minor/0036.JPEG;B;3;control
+223;validation/01-minor/0047.JPEG;D;3;control
+224;validation/01-minor/download (3).jpeg;F;2;control
+226;validation/01-minor/images (3).jpeg;F;2;control
+227;validation/01-minor/images (43).jpeg;W;2;control
+228;validation/01-minor/images (60).jpeg;W;1;control
+229;validation/01-minor/images (69).jpeg;D;2;control
+230;validation/01-minor/images (81).jpeg;W;1;control
+231;validation/01-minor/images (90).jpeg;D;1;control
+233;validation/01-minor/images - 2022-12-13T213955.333.jpeg;T;1;control
+234;validation/02-moderate/0002.JPEG;F;3;control
+237;validation/02-moderate/0011.jpeg;D;3;control
+238;validation/02-moderate/0015.jpeg;W;3;control
+239;validation/02-moderate/0018.JPEG;H;3;control
+240;validation/02-moderate/0021.JPEG;D;1;control
+241;validation/02-moderate/0024.jpeg;F;3;control
+243;validation/02-moderate/0030.JPEG;F;3;control
+244;validation/02-moderate/0033.JPEG;H;1;control
+246;validation/02-moderate/0040.JPEG;H;3;control
+248;validation/02-moderate/0046.JPEG;D;3;control
+249;validation/02-moderate/0049.JPEG;F;3;control
+251;validation/02-moderate/0055.JPEG;D;3;control
+252;validation/02-moderate/4d9f21ac40954a348560ce60af2b69f9_thb.jpg;H;3;control
+254;validation/02-moderate/download (19).jpeg;H;3;control
+255;validation/02-moderate/download (28).jpeg;F;3;control
+256;validation/02-moderate/images (4).jpeg;T;3;control
+257;validation/02-moderate/images (63).jpeg;F;1;control
+258;validation/03-severe/0002.JPEG;D;3;control
+259;validation/03-severe/0006.JPEG;F;3;control
+260;validation/03-severe/0010.jpeg;H;3;control
+261;validation/03-severe/0014.JPEG;H;3;control
+263;validation/03-severe/0021.JPEG;F;3;control
+265;validation/03-severe/0029.JPEG;H;3;control
+267;validation/03-severe/0037.jpeg;T;3;control
+268;validation/03-severe/0040.JPEG;H;3;control
+270;validation/03-severe/0048.jpeg;D;3;control
+271;validation/03-severe/0052.JPEG;W;3;control
+272;validation/03-severe/0055.JPEG;D;3;control
+273;validation/03-severe/0059.JPEG;D;1;control
+274;validation/03-severe/0063.JPEG;W;3;control
+275;validation/03-severe/0067.JPEG;D;3;control
+276;validation/03-severe/46ba5d744b2d4ce9ac2192cbc340cf56_thb.jpg;W;3;control
+280;validation/03-severe/images (28).jpeg;D;3;control
+281;validation/03-severe/images - 2022-12-12T151418.948.jpeg;D;3;control

@@ -1,0 +1,145 @@
+﻿part;kind;paint;access;outcome
+D;1;unknown;true;Осмотр
+D;1;unknown;false;Осмотр
+D;1;damaged;true;Локальный ремонт
+D;1;damaged;false;Локальный ремонт
+D;1;intact;true;PDR
+D;1;intact;false;Локальный ремонт
+D;2;unknown;true;Осмотр
+D;2;unknown;false;Осмотр
+D;2;damaged;true;Локальный ремонт
+D;2;damaged;false;Локальный ремонт
+D;2;intact;true;Полировка
+D;2;intact;false;Полировка
+D;3;unknown;true;Осмотр
+D;3;unknown;false;Осмотр
+D;3;damaged;true;Осмотр
+D;3;damaged;false;Осмотр
+D;3;intact;true;Осмотр
+D;3;intact;false;Осмотр
+D;4;unknown;true;Осмотр
+D;4;unknown;false;Осмотр
+D;4;damaged;true;Осмотр
+D;4;damaged;false;Осмотр
+D;4;intact;true;Осмотр
+D;4;intact;false;Осмотр
+H;1;unknown;true;Осмотр
+H;1;unknown;false;Осмотр
+H;1;damaged;true;Локальный ремонт
+H;1;damaged;false;Локальный ремонт
+H;1;intact;true;PDR
+H;1;intact;false;Локальный ремонт
+H;2;unknown;true;Осмотр
+H;2;unknown;false;Осмотр
+H;2;damaged;true;Локальный ремонт
+H;2;damaged;false;Локальный ремонт
+H;2;intact;true;Полировка
+H;2;intact;false;Полировка
+H;3;unknown;true;Осмотр
+H;3;unknown;false;Осмотр
+H;3;damaged;true;Осмотр
+H;3;damaged;false;Осмотр
+H;3;intact;true;Осмотр
+H;3;intact;false;Осмотр
+H;4;unknown;true;Осмотр
+H;4;unknown;false;Осмотр
+H;4;damaged;true;Осмотр
+H;4;damaged;false;Осмотр
+H;4;intact;true;Осмотр
+H;4;intact;false;Осмотр
+W;1;unknown;true;Осмотр
+W;1;unknown;false;Осмотр
+W;1;damaged;true;Локальный ремонт
+W;1;damaged;false;Локальный ремонт
+W;1;intact;true;PDR
+W;1;intact;false;Локальный ремонт
+W;2;unknown;true;Осмотр
+W;2;unknown;false;Осмотр
+W;2;damaged;true;Локальный ремонт
+W;2;damaged;false;Локальный ремонт
+W;2;intact;true;Полировка
+W;2;intact;false;Полировка
+W;3;unknown;true;Осмотр
+W;3;unknown;false;Осмотр
+W;3;damaged;true;Осмотр
+W;3;damaged;false;Осмотр
+W;3;intact;true;Осмотр
+W;3;intact;false;Осмотр
+W;4;unknown;true;Осмотр
+W;4;unknown;false;Осмотр
+W;4;damaged;true;Осмотр
+W;4;damaged;false;Осмотр
+W;4;intact;true;Осмотр
+W;4;intact;false;Осмотр
+T;1;unknown;true;Осмотр
+T;1;unknown;false;Осмотр
+T;1;damaged;true;Локальный ремонт
+T;1;damaged;false;Локальный ремонт
+T;1;intact;true;PDR
+T;1;intact;false;Локальный ремонт
+T;2;unknown;true;Осмотр
+T;2;unknown;false;Осмотр
+T;2;damaged;true;Локальный ремонт
+T;2;damaged;false;Локальный ремонт
+T;2;intact;true;Полировка
+T;2;intact;false;Полировка
+T;3;unknown;true;Осмотр
+T;3;unknown;false;Осмотр
+T;3;damaged;true;Осмотр
+T;3;damaged;false;Осмотр
+T;3;intact;true;Осмотр
+T;3;intact;false;Осмотр
+T;4;unknown;true;Осмотр
+T;4;unknown;false;Осмотр
+T;4;damaged;true;Осмотр
+T;4;damaged;false;Осмотр
+T;4;intact;true;Осмотр
+T;4;intact;false;Осмотр
+B;1;unknown;true;Осмотр
+B;1;unknown;false;Осмотр
+B;1;damaged;true;Локальный ремонт
+B;1;damaged;false;Локальный ремонт
+B;1;intact;true;Локальный ремонт
+B;1;intact;false;Локальный ремонт
+B;2;unknown;true;Осмотр
+B;2;unknown;false;Осмотр
+B;2;damaged;true;Локальный ремонт
+B;2;damaged;false;Локальный ремонт
+B;2;intact;true;Полировка
+B;2;intact;false;Полировка
+B;3;unknown;true;Осмотр
+B;3;unknown;false;Осмотр
+B;3;damaged;true;Осмотр
+B;3;damaged;false;Осмотр
+B;3;intact;true;Осмотр
+B;3;intact;false;Осмотр
+B;4;unknown;true;Осмотр
+B;4;unknown;false;Осмотр
+B;4;damaged;true;Осмотр
+B;4;damaged;false;Осмотр
+B;4;intact;true;Осмотр
+B;4;intact;false;Осмотр
+F;1;unknown;true;Осмотр
+F;1;unknown;false;Осмотр
+F;1;damaged;true;Локальный ремонт
+F;1;damaged;false;Локальный ремонт
+F;1;intact;true;Локальный ремонт
+F;1;intact;false;Локальный ремонт
+F;2;unknown;true;Осмотр
+F;2;unknown;false;Осмотр
+F;2;damaged;true;Локальный ремонт
+F;2;damaged;false;Локальный ремонт
+F;2;intact;true;Полировка
+F;2;intact;false;Полировка
+F;3;unknown;true;Осмотр
+F;3;unknown;false;Осмотр
+F;3;damaged;true;Осмотр
+F;3;damaged;false;Осмотр
+F;3;intact;true;Осмотр
+F;3;intact;false;Осмотр
+F;4;unknown;true;Осмотр
+F;4;unknown;false;Осмотр
+F;4;damaged;true;Осмотр
+F;4;damaged;false;Осмотр
+F;4;intact;true;Осмотр
+F;4;intact;false;Осмотр

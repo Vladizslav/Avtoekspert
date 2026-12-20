@@ -1,0 +1,51 @@
+# Windows runtime and generated local files
+runtime/
+__pycache__/
+*.py[cod]
+*.pyd
+*.dll
+*.exe
+
+# Research datasets, training outputs and checkpoints
+research/data/
+research/**/*.pt
+research/**/*.onnx
+research/**/runs/
+research/**/tune_data/
+
+# Course defense materials and local archives
+Материалы/Kursovaya.docx
+Материалы/Kursovaya.pdf
+Материалы/Defense.pptx
+Материалы/Defense.pdf
+Материалы/Speech.docx
+Материалы/Speech.pdf
+Материалы/Demo.mp4
+*.zip
+*.7z
+
+# Secrets and local deployment state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.htpasswd
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Visitor uploads and generated reports
+uploads/
+logs/
+*.log
+*.sqlite
+*.db
+
+# Temporary research exports
+research/**/runs/
+research/**/labels/
+research/**/tune_data/

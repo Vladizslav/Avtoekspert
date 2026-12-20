@@ -1,0 +1,52 @@
+﻿file;part;kind;pred_part;pred_kind
+validation/01-minor/0002.JPEG;D;2;D;3
+validation/01-minor/0006.JPEG;B;2;B;1
+validation/01-minor/0009.jpeg;D;1;D;3
+validation/01-minor/0012.JPEG;F;1;F;3
+validation/01-minor/0019.JPEG;B;3;F;1
+validation/01-minor/0030.JPEG;B;2;B;2
+validation/01-minor/0033.JPEG;B;1;F;2
+validation/01-minor/0036.JPEG;B;3;T;1
+validation/01-minor/0047.JPEG;D;3;F;2
+validation/01-minor/download (3).jpeg;F;2;F;1
+validation/01-minor/images (3).jpeg;F;2;F;1
+validation/01-minor/images (43).jpeg;W;2;F;2
+validation/01-minor/images (60).jpeg;W;1;D;1
+validation/01-minor/images (69).jpeg;D;2;D;2
+validation/01-minor/images (81).jpeg;W;1;H;3
+validation/01-minor/images (90).jpeg;D;1;D;2
+validation/01-minor/images - 2022-12-13T213955.333.jpeg;T;1;T;1
+validation/02-moderate/0002.JPEG;F;3;F;3
+validation/02-moderate/0011.jpeg;D;3;D;1
+validation/02-moderate/0015.jpeg;W;3;F;3
+validation/02-moderate/0018.JPEG;H;3;H;3
+validation/02-moderate/0021.JPEG;D;1;H;1
+validation/02-moderate/0024.jpeg;F;3;F;1
+validation/02-moderate/0030.JPEG;F;3;H;1
+validation/02-moderate/0033.JPEG;H;1;H;1
+validation/02-moderate/0040.JPEG;H;3;W;1
+validation/02-moderate/0046.JPEG;D;3;H;3
+validation/02-moderate/0049.JPEG;F;3;H;3
+validation/02-moderate/0055.JPEG;D;3;H;3
+validation/02-moderate/4d9f21ac40954a348560ce60af2b69f9_thb.jpg;H;3;H;1
+validation/02-moderate/download (19).jpeg;H;3;H;1
+validation/02-moderate/download (28).jpeg;F;3;W;3
+validation/02-moderate/images (4).jpeg;T;3;H;1
+validation/02-moderate/images (63).jpeg;F;1;W;3
+validation/03-severe/0002.JPEG;D;3;W;3
+validation/03-severe/0006.JPEG;F;3;H;3
+validation/03-severe/0010.jpeg;H;3;B;3
+validation/03-severe/0014.JPEG;H;3;W;3
+validation/03-severe/0021.JPEG;F;3;W;3
+validation/03-severe/0029.JPEG;H;3;H;3
+validation/03-severe/0037.jpeg;T;3;D;3
+validation/03-severe/0040.JPEG;H;3;B;3
+validation/03-severe/0048.jpeg;D;3;D;3
+validation/03-severe/0052.JPEG;W;3;W;3
+validation/03-severe/0055.JPEG;D;3;H;1
+validation/03-severe/0059.JPEG;D;1;H;1
+validation/03-severe/0063.JPEG;W;3;D;3
+validation/03-severe/0067.JPEG;D;3;W;3
+validation/03-severe/46ba5d744b2d4ce9ac2192cbc340cf56_thb.jpg;W;3;W;3
+validation/03-severe/images (28).jpeg;D;3;D;3
+validation/03-severe/images - 2022-12-12T151418.948.jpeg;D;3;W;3

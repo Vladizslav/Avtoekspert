@@ -1,0 +1,125 @@
+﻿group;id;task;actual;top1;top2
+val;1;part;B;B;D
+val;3;part;B;B;T
+val;8;part;W;F;H
+val;9;part;D;D;W
+val;22;part;W;D;W
+val;24;part;B;B;F
+val;32;part;B;T;B
+val;42;part;W;D;H
+val;62;part;D;D;W
+val;74;part;W;W;D
+val;78;part;W;H;D
+control;validation/01-minor/0002.JPEG;part;D;D;H
+control;validation/01-minor/0006.JPEG;part;B;B;T
+control;validation/01-minor/0009.jpeg;part;D;D;B
+control;validation/01-minor/0012.JPEG;part;F;B;F
+control;validation/01-minor/0019.JPEG;part;B;B;D
+control;validation/01-minor/0030.JPEG;part;B;W;F
+control;validation/01-minor/0033.JPEG;part;B;B;W
+control;validation/01-minor/0036.JPEG;part;B;B;T
+control;validation/01-minor/0047.JPEG;part;D;W;F
+control;validation/01-minor/download (3).jpeg;part;F;B;F
+control;validation/01-minor/images (3).jpeg;part;F;H;F
+control;validation/01-minor/images (43).jpeg;part;W;D;H
+control;validation/01-minor/images (60).jpeg;part;W;F;H
+control;validation/01-minor/images (69).jpeg;part;D;D;W
+control;validation/01-minor/images (81).jpeg;part;W;W;H
+control;validation/01-minor/images (90).jpeg;part;D;D;B
+control;validation/01-minor/images - 2022-12-13T213955.333.jpeg;part;T;B;D
+control;validation/02-moderate/0002.JPEG;part;F;F;T
+control;validation/02-moderate/0011.jpeg;part;D;D;F
+control;validation/02-moderate/0015.jpeg;part;W;F;D
+control;validation/02-moderate/0018.JPEG;part;H;H;D
+control;validation/02-moderate/0021.JPEG;part;D;D;T
+control;validation/02-moderate/0024.jpeg;part;F;H;B
+control;validation/02-moderate/0030.JPEG;part;F;H;B
+control;validation/02-moderate/0033.JPEG;part;H;H;F
+control;validation/02-moderate/0040.JPEG;part;H;F;H
+control;validation/02-moderate/0046.JPEG;part;D;B;H
+control;validation/02-moderate/0049.JPEG;part;F;W;H
+control;validation/02-moderate/0055.JPEG;part;D;D;W
+control;validation/02-moderate/4d9f21ac40954a348560ce60af2b69f9_thb.jpg;part;H;H;D
+control;validation/02-moderate/download (19).jpeg;part;H;H;D
+control;validation/02-moderate/download (28).jpeg;part;F;H;F
+control;validation/02-moderate/images (4).jpeg;part;T;D;B
+control;validation/02-moderate/images (63).jpeg;part;F;F;T
+control;validation/03-severe/0002.JPEG;part;D;D;H
+control;validation/03-severe/0006.JPEG;part;F;H;D
+control;validation/03-severe/0010.jpeg;part;H;F;H
+control;validation/03-severe/0014.JPEG;part;H;H;F
+control;validation/03-severe/0021.JPEG;part;F;H;F
+control;validation/03-severe/0029.JPEG;part;H;H;D
+control;validation/03-severe/0037.jpeg;part;T;T;H
+control;validation/03-severe/0040.JPEG;part;H;D;T
+control;validation/03-severe/0048.jpeg;part;D;D;B
+control;validation/03-severe/0052.JPEG;part;W;H;F
+control;validation/03-severe/0055.JPEG;part;D;D;H
+control;validation/03-severe/0059.JPEG;part;D;B;T
+control;validation/03-severe/0063.JPEG;part;W;H;T
+control;validation/03-severe/0067.JPEG;part;D;D;W
+control;validation/03-severe/46ba5d744b2d4ce9ac2192cbc340cf56_thb.jpg;part;W;H;D
+control;validation/03-severe/images (28).jpeg;part;D;D;W
+control;validation/03-severe/images - 2022-12-12T151418.948.jpeg;part;D;D;T
+val;1;kind;1;1;2
+val;3;kind;2;2;1
+val;8;kind;3;1;3
+val;9;kind;3;3;1
+val;22;kind;1;3;1
+val;24;kind;3;1;3
+val;32;kind;3;3;1
+val;42;kind;1;1;3
+val;62;kind;2;3;2
+val;74;kind;1;1;3
+val;78;kind;3;1;3
+control;validation/01-minor/0002.JPEG;kind;2;1;3
+control;validation/01-minor/0006.JPEG;kind;2;2;1
+control;validation/01-minor/0009.jpeg;kind;1;2;1
+control;validation/01-minor/0012.JPEG;kind;1;3;2
+control;validation/01-minor/0019.JPEG;kind;3;1;2
+control;validation/01-minor/0030.JPEG;kind;2;2;1
+control;validation/01-minor/0033.JPEG;kind;1;3;1
+control;validation/01-minor/0036.JPEG;kind;3;3;2
+control;validation/01-minor/0047.JPEG;kind;3;3;1
+control;validation/01-minor/download (3).jpeg;kind;2;2;1
+control;validation/01-minor/images (3).jpeg;kind;2;2;1
+control;validation/01-minor/images (43).jpeg;kind;2;1;2
+control;validation/01-minor/images (60).jpeg;kind;1;1;3
+control;validation/01-minor/images (69).jpeg;kind;2;1;3
+control;validation/01-minor/images (81).jpeg;kind;1;1;2
+control;validation/01-minor/images (90).jpeg;kind;1;1;2
+control;validation/01-minor/images - 2022-12-13T213955.333.jpeg;kind;1;1;2
+control;validation/02-moderate/0002.JPEG;kind;3;3;1
+control;validation/02-moderate/0011.jpeg;kind;3;3;1
+control;validation/02-moderate/0015.jpeg;kind;3;3;1
+control;validation/02-moderate/0018.JPEG;kind;3;3;1
+control;validation/02-moderate/0021.JPEG;kind;1;1;2
+control;validation/02-moderate/0024.jpeg;kind;3;3;1
+control;validation/02-moderate/0030.JPEG;kind;3;3;1
+control;validation/02-moderate/0033.JPEG;kind;1;1;3
+control;validation/02-moderate/0040.JPEG;kind;3;3;1
+control;validation/02-moderate/0046.JPEG;kind;3;3;1
+control;validation/02-moderate/0049.JPEG;kind;3;3;1
+control;validation/02-moderate/0055.JPEG;kind;3;3;2
+control;validation/02-moderate/4d9f21ac40954a348560ce60af2b69f9_thb.jpg;kind;3;3;1
+control;validation/02-moderate/download (19).jpeg;kind;3;3;1
+control;validation/02-moderate/download (28).jpeg;kind;3;3;1
+control;validation/02-moderate/images (4).jpeg;kind;3;3;1
+control;validation/02-moderate/images (63).jpeg;kind;1;3;1
+control;validation/03-severe/0002.JPEG;kind;3;3;1
+control;validation/03-severe/0006.JPEG;kind;3;3;1
+control;validation/03-severe/0010.jpeg;kind;3;3;2
+control;validation/03-severe/0014.JPEG;kind;3;3;1
+control;validation/03-severe/0021.JPEG;kind;3;3;1
+control;validation/03-severe/0029.JPEG;kind;3;3;1
+control;validation/03-severe/0037.jpeg;kind;3;3;1
+control;validation/03-severe/0040.JPEG;kind;3;3;1
+control;validation/03-severe/0048.jpeg;kind;3;3;1
+control;validation/03-severe/0052.JPEG;kind;3;1;3
+control;validation/03-severe/0055.JPEG;kind;3;3;1
+control;validation/03-severe/0059.JPEG;kind;1;3;2
+control;validation/03-severe/0063.JPEG;kind;3;3;1
+control;validation/03-severe/0067.JPEG;kind;3;3;1
+control;validation/03-severe/46ba5d744b2d4ce9ac2192cbc340cf56_thb.jpg;kind;3;3;2
+control;validation/03-severe/images (28).jpeg;kind;3;3;1
+control;validation/03-severe/images - 2022-12-12T151418.948.jpeg;kind;3;3;1
